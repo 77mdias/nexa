@@ -6,8 +6,8 @@ export const en: Content = {
     lang: "en",
     path: "/en",
     ogLocale: "en_US",
-    ogImage: "/og-en.jpg",
-    ogImageAlt: "Nexa logo, Systems and Apps: we connect technology, processes and results.",
+    ogImage: "/preview-en.jpg",
+    ogImageAlt: "Nexa, Systems and Apps: systems, apps, automation, AI, websites and integrations. We connect technology, processes and results.",
     title: "Nexa · Systems and Apps | Presidente Prudente, Brazil",
     description:
       "Custom systems, apps, AI automation, websites and integrations for small and mid-sized businesses. You talk to the people who build it, on WhatsApp.",
