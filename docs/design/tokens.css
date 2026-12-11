@@ -23,8 +23,8 @@
   --font-body: 'Figtree', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --font-label: 'Figtree', system-ui, sans-serif;
-  --text-display-size: clamp(48px, 8.4vw, 148px);
-  --text-display-line: 0.9;
+  --text-display-size: clamp(48px, 7.4vw, 132px);
+  --text-display-line: 1.05;
   --text-display-tracking: -0.03em;
   --text-display-weight: 800;
   --text-h2-size: clamp(34px, 4.6vw, 72px);

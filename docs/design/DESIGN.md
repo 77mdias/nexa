@@ -70,7 +70,7 @@ trabalho real da empresa: integrações, bots de WhatsApp, automações e sistem
 | regra | exemplo |
 |---|---|
 | "A gente", informal, frases curtas | "A gente entende como sua empresa funciona e constrói o sistema em volta disso." |
-| Título em duas batidas, a segunda marcada | "Do problema / **ao sistema.**" · "Fala com quem / **constrói.**" |
+| Título em duas batidas, a segunda marcada | "O que a gente / **constrói.**" · "Fala com quem / **constrói.**" |
 | Rótulo de sistema em mono minúsculo | `whatsapp.node` · `agenda.flow` · `deploy 100%` · `nexa × sua-empresa` |
 | Botão na voz do cliente | "Quero conversar no WhatsApp" · "Ver o sistema funcionando" |
 | Proibido | "eleve", "revolucione", "solução completa", "sem complicação", "transforme seu negócio" |
@@ -136,7 +136,7 @@ ghosttp, que faz isso com uma fonte de pixel; a Nexa faz com mono, a fonte de qu
 
 | token | CSS | entrelinha | tracking | peso | onde |
 |---|---|---|---|---|---|
-| `display` | `clamp(48px, 8.4vw, 148px)`, `font-stretch: 118%` | 0.9 | −0.03em | 800 | h1 do hero, duas linhas desalinhadas |
+| `display` | `clamp(48px, 7.4vw, 132px)`, `font-stretch: 118%` | 1.05 | −0.03em | 800 | h1 do hero, três linhas em degraus |
 | `h2` | `clamp(34px, 4.6vw, 72px)`, `font-stretch: 112%` | 0.98 | −0.025em | 700 | título de seção |
 | `h3` | `clamp(24px, 2.4vw, 36px)` | 1.05 | −0.02em | 700 | serviço, sócio, projeto |
 | `keyword` | `clamp(16px, 2.2vw, 34px)` mono | 1.2 | 0.06em | 700, caixa alta | "SOB MEDIDA" no hero |
@@ -168,7 +168,7 @@ o que gera negrito falso).
 | # | seção | faixa | conteúdo | momento-herói |
 |---|---|---|---|---|
 | — | nav | pílula de vidro | `nexa` · Serviços · Projetos · Processo · Quem somos · **WhatsApp** | — |
-| 1 | Hero | noite + malha de pontos | selo "atendendo agora · Presidente Prudente/SP"; h1 "Do problema / ao sistema." com a palavra-chave SOB MEDIDA; nó `seu-negocio` à esquerda e `sistema` à direita, ligados pelo nó Nexa; 2 botões | **o fio se desenha** e as portas pipocam |
+| 1 | Hero | noite + malha de pontos | selo "atendendo agora · Presidente Prudente/SP"; h1 "Do problema / à solução / em sistema." com a palavra-chave SOB MEDIDA; nó `seu-negocio` à esquerda e `sistema` à direita, ligados pelo nó Nexa; 2 botões | **o fio se desenha** e as portas pipocam |
 | 2 | Faixa | ciano | sites → whatsapp · agenda.flow · dashboards · automação com IA · sob medida | marquee (ambiente) |
 | 3 | Serviços | papel | 5 nós-acordeão em grade 4/2: sites e landing pages · sistemas de agendamento · dashboards · dados, automação e IA · sob medida; nota "suporte e manutenção mensal" | os nós entram em escada |
 | 4 | Projetos | noite | capturas reais (CriptEnv, Central do Correspondente e outros) em molduras de nó | **trilho horizontal preso** (300vh) |
