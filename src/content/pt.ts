@@ -3,14 +3,14 @@
 
 export const WHATSAPP = "5518997935436";
 
-// Contatos profissionais nos cartões de co-fundador (iguais nos dois idiomas).
+// Contatos profissionais nos cartões de co-fundador e no rodapé (iguais nos dois idiomas).
 export const WILLIAM_LINKS = [
-  { label: "Instagram @williammoreiradiias", href: "https://www.instagram.com/williammoreiradiias/" },
-  { label: "WhatsApp (18) 99793-5436", href: "https://wa.me/5518997935436" },
+  { net: "Instagram", text: "@williammoreiradiias", href: "https://www.instagram.com/williammoreiradiias/" },
+  { net: "WhatsApp", text: "(18) 99793-5436", href: "https://wa.me/5518997935436" },
 ];
 export const JEAN_LINKS = [
-  { label: "Instagram @77mdiasdev", href: "https://www.instagram.com/77mdiasdev/" },
-  { label: "WhatsApp (18) 99816-8225", href: "https://wa.me/5518998168225" },
+  { net: "Instagram", text: "@77mdiasdev", href: "https://www.instagram.com/77mdiasdev/" },
+  { net: "WhatsApp", text: "(18) 99816-8225", href: "https://wa.me/5518998168225" },
 ];
 
 export const pt = {
@@ -219,7 +219,6 @@ export const pt = {
     claim: "Conectamos tecnologia, processos e resultados.",
     signature: "Sistemas e App",
     city: "Presidente Prudente/SP",
-    contact: "WhatsApp (18) 99793-5436",
     rights: "© 2026 Nexa",
     deploy: "deploy",
     live: "no ar",
