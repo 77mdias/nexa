@@ -18,6 +18,8 @@ export const pt = {
     lang: "pt-BR",
     path: "/",
     ogLocale: "pt_BR",
+    ogImage: "/og-pt.jpg",
+    ogImageAlt: "Logo da Nexa, Sistemas e App: conectamos tecnologia, processos e resultados.",
     title: "Nexa · Sistemas e App | Presidente Prudente/SP",
     description:
       "Sistemas, apps, automação com IA, sites e integrações sob medida para pequenas e médias empresas. Você fala com quem constrói, pelo WhatsApp.",
