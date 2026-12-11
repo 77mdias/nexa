@@ -1,4 +1,4 @@
-import { type Content, JEAN_LINKS } from "./pt";
+import { type Content, JEAN_LINKS, WILLIAM_LINKS } from "./pt";
 
 // English version. Same shape as pt.ts (the Content type enforces it).
 export const en: Content = {
@@ -140,7 +140,7 @@ export const en: Content = {
         name: "William",
         role: "CO-FOUNDER · BUSINESS",
         text: "Comes from real estate sales. He talks with you, understands the problem and only closes what makes sense for your budget.",
-        links: [],
+        links: WILLIAM_LINKS,
         img: "/socios/william.jpg",
         alt: "William in a navy suit with arms crossed, in an office",
         width: 680,
