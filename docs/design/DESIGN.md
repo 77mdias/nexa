@@ -221,8 +221,8 @@ Todos estão no `preview.html`, com o CSS gerado em `tokens.css` (classes `.ds-*
 - **`service`:** nó-acordeão com `<details name="servicos">`: um aberto por vez, teclado e leitor de tela de graça. O
   "+" gira 45°; o painel cresce até a altura do texto (sem altura fixa).
 - **`chat`:** painel papel com balões; os do cliente em tinta à direita, os da Nexa em branco com o nome do sócio em mono.
-- **`partner`:** cartão branco com foto 3:4, cargo em mono (`CO-FUNDADOR · NEGÓCIOS`, `CO-FUNDADOR · DESENVOLVIMENTO ·
-  77MDIASDEV`), nome em display e uma frase.
+- **`partner`:** cartão branco com foto 3:4, cargo em mono (`CO-FUNDADOR · NEGÓCIOS`, `CO-FUNDADOR · FORWARD
+  DEPLOYED ENGINEER · AI ENGINEER`), nome em display, uma frase e links de contato em azul.
 - **`lockup`:** a logo provisória (símbolo + `NEXA` + `SISTEMAS E APP`), só sobre a noite.
 - **`status`:** pílula com ponto verde pulsando.
 - **`key`:** palavra-chave em caixa invertida (papel sobre noite). No máximo uma por título.
@@ -282,8 +282,9 @@ Três curvas no projeto inteiro; linear só para o que acompanha a rolagem e o m
 | 14 | **compare**: riscar ↔ acender | hover, foco | CSS puro | OhhMyDesign (lá era JS) |
 | 15 | **wordmark-letters** | cursor | JS + rAF, só `pointer: fine` | rodapé do OhhMyDesign |
 | 16 | **status-pulse** | ambiente, 2,4s | CSS | OhhMyDesign |
+| 17 | **particle-title**: o título do hero vira ~10 mil pontos que o mouse empurra | carga + cursor | canvas 2D, mola `a = (alvo − pos)·0.02`, `v = (v + a)·0.86`, raio 96px; o `<h1>` real fica transparente por cima | título de partículas do OhhMyDesign (pedido do Jean em 2026-12-11), corrigido: texto acessível, laço para quando assenta, só com mouse, ≥ 681px e sem reduced motion |
 
-**Ficou de fora de propósito:** o título de partículas em canvas (pesado e sem texto para leitor de tela), o cursor
+**Ficou de fora de propósito:** o cursor
 desenhado com `cursor: none` (atrapalha quem usa zoom e alto contraste), os bichos e o som (brincadeira demais para o
 público de dono de empresa), o baralho de cartas e o CTA pela hora do dia.
 
@@ -373,14 +374,20 @@ motion incompleto (agora completo), laços de rAF eternos (agora só com rolagem
 
 **Fechadas (2026-12-11):**
 - Nome: **Nexa** · Sistemas e App (o repositório `nexa` já está certo).
-- Jean aparece no site também como **77mdiasdev**: no cartão de co-fundador e no chat do processo.
+- Jean aparece como **Forward Deployed Engineer · AI Engineer** no cartão de co-fundador, com links para o Instagram
+  @77mdiasdev e o WhatsApp profissional, e como **77mdiasdev** no chat do processo.
 - Fotos dos co-fundadores em `public/socios/` (do William, a versão de terno azul-marinho, que combina com a do Jean).
+
+- Stack: Next.js 16 no **Cloudflare Workers pelo vinext**, no molde do AutoGiro; domínio **nexa.wdias.tech**.
+- Idiomas: **português em `/`**, inglês em `/en`, com um globo no nav para trocar.
+- Projetos no site: **AutoGiro** e **Central do Correspondente** (capturas tiradas dos sistemas no ar). Por isso a
+  seção "Produtos" saiu: os dois projetos ficam na cena presa de projetos.
+- Imagens já reduzidas em `public/` e servidas com `<img>` (sem `next/image` e sem Cloudflare Images): são poucas, e
+  assim o Worker não precisa de binding nenhum.
 
 **Em aberto:**
 1. **Logo em vetor** com o letreiro NEXA, versão escura para o papel e favicon.
-2. **Projetos:** quais entram na cena de projetos e se os clientes autorizam mostrar as capturas.
-3. **Idiomas:** só PT agora, ou PT + EN desde o começo.
-4. **Domínio e hospedagem** (Cloudflare?).
+2. Textos finais revisados por William e Jean.
 
 ---
 
