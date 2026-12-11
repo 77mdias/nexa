@@ -60,6 +60,9 @@ trabalho real da empresa: integrações, bots de WhatsApp, automações e sistem
 - **Limites:** o símbolo é branco cromado e foi feito para fundo escuro; no papel ele some. O fundo foi removido pelo
   brilho, então a sombra da dobra do "N" ficou levemente manchada. **Falta redesenhar a logo em vetor (SVG)**, com
   NEXA, uma versão escura para o papel e o símbolo sozinho para o favicon.
+- **Ícones e prévia de link** (`public/`): `favicon.ico` (16, 32 e 48px, com o "N" aproximado para ler bem pequeno),
+  `apple-touch-icon.png`, `icon-192/512.png`, `icon-maskable-512.png` e `og-pt.jpg` / `og-en.jpg` (1200×630), sempre sobre
+  a noite `#0B0F17`. Ao trocar a logo, refazer todos.
 - **No site:** logo só nas faixas escuras (nav, hero, rodapé); respiro mínimo = altura do "X"; nunca sobre o ciano.
 - **Ponte com o conceito:** a órbita do símbolo é o mesmo gesto do fio do site (uma curva que liga pontas).
 
