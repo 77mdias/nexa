@@ -380,7 +380,7 @@ html:not(.js) .thread-label {
 .hero-title {
   grid-column: 1 / -1;
   margin: 26px 0 clamp(28px, 4vw, 56px);
-  font: 800 var(--text-display) / 0.97 var(--font-display);
+  font: 800 var(--text-display) / 1.05 var(--font-display);
   font-stretch: 118%;
   letter-spacing: -0.03em;
 }
@@ -1102,7 +1102,7 @@ html:not(.js) .compare .old > span:last-child {
   }
   .hero-title {
     margin: 18px 0 28px;
-    font-size: min(var(--text-display), 11.5vh);
+    font-size: min(var(--text-display), 10.8vh);
   }
   .hero-graph {
     margin-top: -2.8vw;
@@ -1188,7 +1188,7 @@ html:not(.js) .compare .old > span:last-child {
 }
 @media (max-width: 560px) {
   .hero-title {
-    font-size: clamp(34px, 11.6vw, 48px); /* a linha mais longa cabe até em 320px */
+    font-size: clamp(34px, 11.3vw, 48px); /* a linha mais longa cabe até em 320px */
   }
   .nav-logo .lockup-word {
     display: none;

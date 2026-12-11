@@ -39,7 +39,7 @@ export const pt = {
   whatsappText: "Oi, Nexa! Quero conversar sobre um sistema para a minha empresa.",
   hero: {
     status: "atendendo agora · Presidente Prudente/SP",
-    title: ["Do problema", "em solução", "ao sistema."],
+    title: ["Do problema", "à solução", "em sistema."],
     keyword: "sob medida",
     lead:
       "A Nexa cria sistemas, apps, automações e sites para pequenas e médias empresas. A gente entende como o seu negócio funciona hoje e constrói a tecnologia em volta disso, sem você precisar falar \"tecniquês\".",
