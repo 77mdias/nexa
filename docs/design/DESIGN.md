@@ -282,8 +282,9 @@ Três curvas no projeto inteiro; linear só para o que acompanha a rolagem e o m
 | 14 | **compare**: riscar ↔ acender | hover, foco | CSS puro | OhhMyDesign (lá era JS) |
 | 15 | **wordmark-letters** | cursor | JS + rAF, só `pointer: fine` | rodapé do OhhMyDesign |
 | 16 | **status-pulse** | ambiente, 2,4s | CSS | OhhMyDesign |
+| 17 | **particle-title**: o título do hero vira ~10 mil pontos que o mouse empurra | carga + cursor | canvas 2D, mola `a = (alvo − pos)·0.02`, `v = (v + a)·0.86`, raio 96px; o `<h1>` real fica transparente por cima | título de partículas do OhhMyDesign (pedido do Jean em 2026-12-11), corrigido: texto acessível, laço para quando assenta, só com mouse, ≥ 681px e sem reduced motion |
 
-**Ficou de fora de propósito:** o título de partículas em canvas (pesado e sem texto para leitor de tela), o cursor
+**Ficou de fora de propósito:** o cursor
 desenhado com `cursor: none` (atrapalha quem usa zoom e alto contraste), os bichos e o som (brincadeira demais para o
 público de dono de empresa), o baralho de cartas e o CTA pela hora do dia.
 
