@@ -292,6 +292,17 @@ export function Site({ c }: { c: Content }) {
                       <small>{p.role}</small>
                       <h3>{p.name}</h3>
                       <p>{p.text}</p>
+                      {p.links.length > 0 && (
+                        <ul className="partner-links">
+                          {p.links.map((l) => (
+                            <li key={l.href}>
+                              <a href={l.href} {...external}>
+                                {l.label}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
                     </div>
                   </article>
                 </div>

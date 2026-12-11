@@ -221,8 +221,8 @@ Todos estão no `preview.html`, com o CSS gerado em `tokens.css` (classes `.ds-*
 - **`service`:** nó-acordeão com `<details name="servicos">`: um aberto por vez, teclado e leitor de tela de graça. O
   "+" gira 45°; o painel cresce até a altura do texto (sem altura fixa).
 - **`chat`:** painel papel com balões; os do cliente em tinta à direita, os da Nexa em branco com o nome do sócio em mono.
-- **`partner`:** cartão branco com foto 3:4, cargo em mono (`CO-FUNDADOR · NEGÓCIOS`, `CO-FUNDADOR · DESENVOLVIMENTO ·
-  77MDIASDEV`), nome em display e uma frase.
+- **`partner`:** cartão branco com foto 3:4, cargo em mono (`CO-FUNDADOR · NEGÓCIOS`, `CO-FUNDADOR · FORWARD
+  DEPLOYED ENGINEER · AI ENGINEER`), nome em display, uma frase e, quando houver, links de contato em azul.
 - **`lockup`:** a logo provisória (símbolo + `NEXA` + `SISTEMAS E APP`), só sobre a noite.
 - **`status`:** pílula com ponto verde pulsando.
 - **`key`:** palavra-chave em caixa invertida (papel sobre noite). No máximo uma por título.
@@ -374,7 +374,8 @@ motion incompleto (agora completo), laços de rAF eternos (agora só com rolagem
 
 **Fechadas (2026-12-11):**
 - Nome: **Nexa** · Sistemas e App (o repositório `nexa` já está certo).
-- Jean aparece no site também como **77mdiasdev**: no cartão de co-fundador e no chat do processo.
+- Jean aparece como **Forward Deployed Engineer · AI Engineer** no cartão de co-fundador, com links para o Instagram
+  @77mdiasdev e o WhatsApp profissional, e como **77mdiasdev** no chat do processo.
 - Fotos dos co-fundadores em `public/socios/` (do William, a versão de terno azul-marinho, que combina com a do Jean).
 
 - Stack: Next.js 16 no **Cloudflare Workers pelo vinext**, no molde do AutoGiro; domínio **nexa.wdias.tech**.

@@ -3,6 +3,12 @@
 
 export const WHATSAPP = "5518988125925";
 
+// Contatos profissionais do Jean, no cartão de co-fundador (iguais nos dois idiomas).
+export const JEAN_LINKS = [
+  { label: "Instagram @77mdiasdev", href: "https://www.instagram.com/77mdiasdev/" },
+  { label: "WhatsApp (18) 99816-8225", href: "https://wa.me/5518998168225" },
+];
+
 export const pt = {
   meta: {
     lang: "pt-BR",
@@ -143,6 +149,7 @@ export const pt = {
         name: "William",
         role: "CO-FUNDADOR · NEGÓCIOS",
         text: "Vem das vendas imobiliárias. Conversa com você, entende o problema e fecha só o que faz sentido para o seu bolso.",
+        links: [] as typeof JEAN_LINKS,
         img: "/socios/william.jpg",
         alt: "William, de terno azul-marinho e braços cruzados, num escritório",
         width: 680,
@@ -150,8 +157,9 @@ export const pt = {
       },
       {
         name: "Jean",
-        role: "CO-FUNDADOR · DESENVOLVIMENTO · 77MDIASDEV",
-        text: "Desenvolvedor full-cycle, do banco de dados ao servidor. Constrói o sistema, manda as prévias e cuida do suporte depois da entrega.",
+        role: "CO-FUNDADOR · FORWARD DEPLOYED ENGINEER · AI ENGINEER",
+        text: "Trabalha perto de quem usa: entende a rotina da empresa, constrói o sistema, coloca a IA para trabalhar dentro dele e acompanha depois da entrega.",
+        links: JEAN_LINKS,
         img: "/socios/jean.jpg",
         alt: "Jean, de terno azul-marinho e camisa branca, em fundo claro",
         width: 900,
