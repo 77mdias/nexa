@@ -1,4 +1,4 @@
-// Nexo — gerado por ds_build.py. Segundos, prontos para GSAP/Motion.
+// Nexa — gerado por ds_build.py. Segundos, prontos para GSAP/Motion.
 export const dur = {
   "fast": 0.15,
   "hover": 0.2,

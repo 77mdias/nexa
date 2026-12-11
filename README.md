@@ -1,6 +1,6 @@
-# NEXO · Sistemas e App
+# Nexa · Sistemas e App
 
-Site-portfólio da NEXO, empresa de William (negócios e vendas) e Jean (desenvolvimento).
+Site-portfólio da Nexa, empresa de William (negócios e vendas) e Jean (desenvolvimento).
 
 ## Estado
 
