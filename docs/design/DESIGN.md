@@ -376,11 +376,16 @@ motion incompleto (agora completo), laços de rAF eternos (agora só com rolagem
 - Jean aparece no site também como **77mdiasdev**: no cartão de co-fundador e no chat do processo.
 - Fotos dos co-fundadores em `public/socios/` (do William, a versão de terno azul-marinho, que combina com a do Jean).
 
+- Stack: Next.js 16 no **Cloudflare Workers pelo vinext**, no molde do AutoGiro; domínio **nexa.wdias.tech**.
+- Idiomas: **português em `/`**, inglês em `/en`, com um globo no nav para trocar.
+- Projetos no site: **AutoGiro** e **Central do Correspondente** (capturas tiradas dos sistemas no ar). Por isso a
+  seção "Produtos" saiu: os dois projetos ficam na cena presa de projetos.
+- Imagens já reduzidas em `public/` e servidas com `<img>` (sem `next/image` e sem Cloudflare Images): são poucas, e
+  assim o Worker não precisa de binding nenhum.
+
 **Em aberto:**
 1. **Logo em vetor** com o letreiro NEXA, versão escura para o papel e favicon.
-2. **Projetos:** quais entram na cena de projetos e se os clientes autorizam mostrar as capturas.
-3. **Idiomas:** só PT agora, ou PT + EN desde o começo.
-4. **Domínio e hospedagem** (Cloudflare?).
+2. Textos finais revisados por William e Jean.
 
 ---
 

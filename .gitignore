@@ -5,3 +5,9 @@ out/
 .env.*
 !.env.example
 .DS_Store
+dist/
+.cloudflare/
+.wrangler/
+next-env.d.ts
+*.tsbuildinfo
+.vinext/
