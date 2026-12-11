@@ -128,8 +128,9 @@ export function Site({ c }: { c: Content }) {
           </p>
           <h1 className="hero-title">
             <span>{c.hero.title[0]}</span>
+            <span>{c.hero.title[1]}</span>
             <span>
-              {c.hero.title[1]} <em className="ds-key">{c.hero.keyword}</em>
+              {c.hero.title[2]} <em className="ds-key">{c.hero.keyword}</em>
             </span>
           </h1>
           <ParticleTitle />

@@ -27,7 +27,7 @@ export const en: Content = {
   whatsappText: "Hi, Nexa! I'd like to talk about a system for my business.",
   hero: {
     status: "available now · Presidente Prudente, Brazil",
-    title: ["From problem", "to system."],
+    title: ["From problem", "to solution", "to system."],
     keyword: "custom-built",
     lead:
       "Nexa builds systems, apps, automations and websites for small and mid-sized businesses. We learn how your business runs today and build the technology around it, no tech jargon required.",
