@@ -42,6 +42,31 @@ function Globe() {
   );
 }
 
+// Mesmos desenhos do ateliesys (src/components: SOCIAL_ICONS).
+function WhatsAppIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+      <path
+        fill="currentColor"
+        stroke="none"
+        transform="translate(7.4 7) scale(.4)"
+        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+      />
+    </svg>
+  );
+}
+
+function InstagramIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <path d="M17.5 6.5h.01" />
+    </svg>
+  );
+}
+
 function Band({ id, light, className = "", children }: { id?: string; light?: boolean; className?: string; children: ReactNode }) {
   return (
     <section id={id} className={`sec ${className}`} data-band={light ? "light" : undefined}>
@@ -296,7 +321,7 @@ export function Site({ c }: { c: Content }) {
                         {p.links.map((l) => (
                           <li key={l.href}>
                             <a href={l.href} {...external}>
-                              {l.label}
+                              {l.net} {l.text}
                             </a>
                           </li>
                         ))}
@@ -347,11 +372,17 @@ export function Site({ c }: { c: Content }) {
           <Lockup signature={c.footer.signature} />
           <p className="footer-claim">{c.footer.claim}</p>
           <ul className="footer-list">
-            <li>
-              <a href={wa} {...external}>
-                {c.footer.contact}
-              </a>
-            </li>
+            {c.about.people.map((p) => (
+              <li key={p.name} className="footer-person">
+                <b>{p.name}</b>
+                {p.links.map((l) => (
+                  <a key={l.href} href={l.href} aria-label={`${l.net} ${l.text} (${p.name})`} {...external}>
+                    {l.net === "WhatsApp" ? <WhatsAppIcon /> : <InstagramIcon />}
+                    {l.text}
+                  </a>
+                ))}
+              </li>
+            ))}
             <li>{c.footer.city}</li>
             <li>
               <a href={lang.href} hrefLang={lang.hrefLang} lang={lang.hrefLang}>
