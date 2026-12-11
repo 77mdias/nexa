@@ -399,6 +399,26 @@ html:not(.js) .thread-label {
 .hero-copy {
   grid-column: 1 / span 5;
 }
+/* título de partículas (particle-title.tsx): o canvas desenha, o <h1> fica transparente por cima, para leitura */
+.hero-particles {
+  position: absolute;
+  z-index: 1;
+  display: none;
+  pointer-events: none;
+}
+.particles-on .hero-particles {
+  display: block;
+}
+.particles-on .hero-title > span {
+  color: transparent;
+}
+.hero-title,
+.hero-copy,
+.hero-graph,
+.hero-status {
+  position: relative;
+  z-index: 2;
+}
 .hero-copy .lead {
   margin: 0;
 }

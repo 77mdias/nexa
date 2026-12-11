@@ -1,6 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 import { type Content, whatsappUrl } from "@/content/pt";
 import { Motion } from "./motion";
+import { ParticleTitle } from "./particle-title";
 
 // A página inteira (mapa em docs/design/DESIGN.md §4). Faixas noite/papel: data-band="light" troca as variáveis.
 const i = (n: number) => ({ "--i": n }) as CSSProperties;
@@ -106,6 +107,7 @@ export function Site({ c }: { c: Content }) {
               {c.hero.title[1]} <em className="ds-key">{c.hero.keyword}</em>
             </span>
           </h1>
+          <ParticleTitle />
           <div className="hero-copy">
             <p className="lead">{c.hero.lead}</p>
             <div className="hero-ctas">
