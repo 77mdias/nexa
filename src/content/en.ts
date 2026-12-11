@@ -206,7 +206,7 @@ export const en: Content = {
     claim: "We connect technology, processes and results.",
     signature: "Systems and Apps",
     city: "Presidente Prudente, Brazil",
-    contact: "WhatsApp +55 18 98812-5925",
+    contact: "WhatsApp +55 18 99793-5436",
     rights: "© 2026 Nexa",
     deploy: "deploy",
     live: "live",

@@ -1,7 +1,7 @@
 // Textos do site em português. en.ts segue o mesmo formato (o tipo Content obriga).
 // Preço nunca aparece no site: é combinado no WhatsApp e fechado em contrato.
 
-export const WHATSAPP = "5518988125925";
+export const WHATSAPP = "5518997935436";
 
 // Contatos profissionais nos cartões de co-fundador (iguais nos dois idiomas).
 export const WILLIAM_LINKS = [
@@ -219,7 +219,7 @@ export const pt = {
     claim: "Conectamos tecnologia, processos e resultados.",
     signature: "Sistemas e App",
     city: "Presidente Prudente/SP",
-    contact: "WhatsApp (18) 98812-5925",
+    contact: "WhatsApp (18) 99793-5436",
     rights: "© 2026 Nexa",
     deploy: "deploy",
     live: "no ar",
