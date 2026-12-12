@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=960, height=640" />
+    <title>Nexa, símbolo animado</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <!-- track: posição da ponta da órbita por quadro, gravada pelo Blender (blender/scene.py) -->
+    <script src="assets/track.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 960px;
+        height: 640px;
+        overflow: hidden;
+        background: transparent;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      #symbol {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 960px;
+        height: 640px;
+        z-index: 2;
+      }
+      .light {
+        position: absolute;
+        left: 0;
+        top: 0;
+        border-radius: 50%;
+        opacity: 0;
+      }
+      /* atrás do símbolo: clarão largo; na frente: o ponto de luz */
+      #bloom {
+        width: 170px;
+        height: 170px;
+        margin: -85px 0 0 -85px;
+        z-index: 1;
+        background: radial-gradient(closest-side, rgb(20 168 255 / 0.42), rgb(20 168 255 / 0.12) 45%, rgb(20 168 255 / 0));
+      }
+      #spark {
+        width: 72px;
+        height: 72px;
+        margin: -36px 0 0 -36px;
+        z-index: 3;
+        background: radial-gradient(closest-side, rgb(255 255 255 / 0.95), rgb(140 235 255 / 0.55) 22%, rgb(20 168 255 / 0.16) 55%, rgb(20 168 255 / 0));
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8.4" data-fps="60" data-width="960" data-height="640">
+      <div id="bloom" class="light" data-layout-ignore></div>
+      <video id="symbol" class="clip" src="assets/symbol.webm" data-start="0" data-duration="8.4" data-track-index="0" muted playsinline></video>
+      <div id="spark" class="light" data-layout-ignore></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const lights = ["#bloom", "#spark"];
+      // Um passo por quadro: a luz fica presa à ponta da órbita, que já vem com a curva de tempo certa do 3D.
+      window.TRACK.forEach(([x, y, power], i) => {
+        tl.set(lights, { x: x * 960, y: y * 640, opacity: power }, i / 60);
+      });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

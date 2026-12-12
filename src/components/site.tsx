@@ -1,6 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 import { type Content, whatsappUrl } from "@/content/pt";
 import { structuredData } from "@/lib/structured-data";
+import { HeroLogo } from "./hero-logo";
 import { Motion } from "./motion";
 import { ParticleTitle } from "./particle-title";
 
@@ -156,9 +157,7 @@ export function Site({ c }: { c: Content }) {
               <b>{c.hero.from.title}</b>
               <i className="port" />
             </div>
-            <div className="hero-node">
-              <img src="/nexa-simbolo.svg" alt="" width={300} height={175} />
-            </div>
+            <HeroLogo />
             <div className="gnode gnode-to">
               <i className="port" />
               <small>{c.hero.to.tag}</small>
