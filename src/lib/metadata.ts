@@ -8,7 +8,7 @@ export function siteMetadata(c: Content): Metadata {
     metadataBase: new URL(SITE_URL),
     title: c.meta.title,
     description: c.meta.description,
-    alternates: { canonical: c.meta.path, languages: { "pt-BR": "/", en: "/en" } },
+    alternates: { canonical: c.meta.path, languages: { "pt-BR": "/", en: "/en", "x-default": "/" } },
     openGraph: {
       title: c.meta.title,
       description: c.meta.description,

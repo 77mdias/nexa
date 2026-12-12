@@ -56,7 +56,7 @@ img {
   translate: 0 0;
 }
 
-/* ---------- logo (provisória: símbolo da arte + letreiro em texto) ---------- */
+/* ---------- logo (símbolo em vetor + letreiro em texto) ---------- */
 .lockup {
   display: inline-flex;
   align-items: center;

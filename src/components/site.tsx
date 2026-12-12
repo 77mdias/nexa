@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 import { type Content, whatsappUrl } from "@/content/pt";
+import { structuredData } from "@/lib/structured-data";
 import { Motion } from "./motion";
 import { ParticleTitle } from "./particle-title";
 
@@ -24,7 +25,7 @@ function SectionHead({ label, title, lead }: { label: string; title: string[]; l
 function Lockup({ signature }: { signature?: string }) {
   return (
     <span className="lockup">
-      <img src="/nexa-simbolo.png" alt="" width={300} height={175} />
+      <img src="/nexa-simbolo.svg" alt="" width={300} height={175} />
       <b className="lockup-word">
         NE<span>X</span>A
       </b>
@@ -82,6 +83,7 @@ export function Site({ c }: { c: Content }) {
 
   return (
     <div className="page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredData(c) }} />
       <a className="skip" href="#conteudo">
         {c.nav.skip}
       </a>
@@ -155,7 +157,7 @@ export function Site({ c }: { c: Content }) {
               <i className="port" />
             </div>
             <div className="hero-node">
-              <img src="/nexa-simbolo.png" alt="" width={300} height={175} />
+              <img src="/nexa-simbolo.svg" alt="" width={300} height={175} />
             </div>
             <div className="gnode gnode-to">
               <i className="port" />
@@ -184,10 +186,10 @@ export function Site({ c }: { c: Content }) {
             {c.services.items.map((s, n) => (
               <details key={s.tag} className="ds-service svc" name="servicos" open={n === 0} data-reveal style={i(n % 3)}>
                 <summary>
-                  <b className="svc-title">
+                  <h3 className="svc-title">
                     <small>{s.tag}</small>
                     {s.title}
-                  </b>
+                  </h3>
                   <span aria-hidden="true">+</span>
                 </summary>
                 <p>{s.text}</p>

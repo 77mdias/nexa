@@ -20,9 +20,9 @@ export const pt = {
     ogLocale: "pt_BR",
     ogImage: "/preview-pt.jpg",
     ogImageAlt: "Nexa, Sistemas e App: sistemas, apps, automação, IA, sites e integrações. Conectamos tecnologia, processos e resultados.",
-    title: "Nexa · Sistemas e App | Presidente Prudente/SP",
+    title: "Criação de sistemas e sites em Presidente Prudente | Nexa",
     description:
-      "Sistemas, apps, automação com IA, sites e integrações sob medida para pequenas e médias empresas. Você fala com quem constrói, pelo WhatsApp.",
+      "Empresa de software em Presidente Prudente/SP: sistemas sob medida, apps, sites, automação com IA e integrações. Fale direto com quem constrói, no WhatsApp.",
   },
   nav: {
     skip: "Pular para o conteúdo",
@@ -154,7 +154,7 @@ export const pt = {
       {
         name: "William",
         role: "CO-FUNDADOR · NEGÓCIOS",
-        text: "Vem das vendas imobiliárias. Conversa com você, entende o problema e fecha só o que faz sentido para o seu bolso.",
+        text: "É com ele que a conversa começa. Escuta o que trava o seu dia a dia, transforma em uma proposta clara, com prazo e valor, e acompanha você até a entrega.",
         links: WILLIAM_LINKS,
         img: "/socios/william.jpg",
         alt: "William, de terno azul-marinho e braços cruzados, num escritório",

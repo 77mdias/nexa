@@ -8,9 +8,9 @@ export const en: Content = {
     ogLocale: "en_US",
     ogImage: "/preview-en.jpg",
     ogImageAlt: "Nexa, Systems and Apps: systems, apps, automation, AI, websites and integrations. We connect technology, processes and results.",
-    title: "Nexa · Systems and Apps | Presidente Prudente, Brazil",
+    title: "Custom Software, Apps & AI Automation in Brazil | Nexa",
     description:
-      "Custom systems, apps, AI automation, websites and integrations for small and mid-sized businesses. You talk to the people who build it, on WhatsApp.",
+      "Brazilian software studio building custom systems, apps, websites, AI automation and integrations for small and mid-sized businesses. Talk to the builders.",
   },
   nav: {
     skip: "Skip to content",
@@ -141,7 +141,7 @@ export const en: Content = {
       {
         name: "William",
         role: "CO-FOUNDER · BUSINESS",
-        text: "Comes from real estate sales. He talks with you, understands the problem and only closes what makes sense for your budget.",
+        text: "Your first conversation is with him. He listens to what slows your day down, turns it into a clear proposal with timeline and price, and stays with you through delivery.",
         links: WILLIAM_LINKS,
         img: "/socios/william.jpg",
         alt: "William in a navy suit with arms crossed, in an office",

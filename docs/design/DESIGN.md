@@ -46,25 +46,23 @@ trabalho real da empresa: integrações, bots de WhatsApp, automações e sistem
 - Ciano por todo lado: o ciano é raro, e é por isso que o olho vai até ele.
 
 ### Logo
-![logo provisória](assets/brand/nexa-simbolo.png)
+![símbolo](assets/brand/nexa-simbolo.svg)
 
 - **Nome:** **Nexa** (de *nexo*, ligação). Assinatura: `SISTEMAS E APP`.
-- **Origem:** a arte de divulgação de 2026-12-11 (JPEG de 1254px do WhatsApp). Ela traz o símbolo, um "N" em fita
-  dobrada, branco cromado de um lado e azul do outro, cortado por uma órbita ciano. Mas o letreiro da arte diz
-  **Nexa**, então não serve como logo.
-- **Logo provisória (componente `lockup`):** o símbolo recortado da arte (`assets/brand/nexa-simbolo.png`) em cima do
-  letreiro `NEXA` em HTML, Archivo 800 com largura 125% e o "X" em azul `#1565E8`, mais `SISTEMAS E APP` com tracking
-  .35em. Como o letreiro é texto, ele fica nítido em qualquer tamanho e não depende do JPEG.
-- **Arquivos da arte, só como referência:** `assets/brand/logo-arte-nexo-transparente.png` (fundo removido pelo
-  brilho) e `assets/brand/logo-arte-nexo-recorte.png` (com o fundo).
-- **Limites:** o símbolo é branco cromado e foi feito para fundo escuro; no papel ele some. O fundo foi removido pelo
-  brilho, então a sombra da dobra do "N" ficou levemente manchada. **Falta redesenhar a logo em vetor (SVG)**, com
-  NEXA, uma versão escura para o papel e o símbolo sozinho para o favicon.
+- **Símbolo:** um "N" em fita dobrada, prata de um lado e azul do outro, cortado por uma órbita ciano. Redesenhado em
+  vetor em 2026-12-11 sobre a arte de divulgação (que dizia NEXO e fica em `logo-arte-nexo-*.png` só como referência).
+- **Letreiro:** `NEXA` em Archivo 800, largura 125%, "X" em azul `#1565E8`; assinatura em Figtree 600, tracking .35em. Nos
+  SVGs, as letras já são curvas: não precisa instalar fonte.
+- **Arquivos** (`assets/brand/`), cada um com a versão `-fundo-claro`:
+  `nexa-logo.svg` (vertical), `nexa-logo-horizontal.svg` e `nexa-simbolo.svg`.
+- **Qual usar:** prata só sobre a noite ou fundo escuro; `-fundo-claro` (tinta e azul) sobre branco e papel. Respiro mínimo =
+  altura do "X"; nunca sobre o ciano.
+- **Ainda não existe** versão de uma cor só (carimbo, bordado, gravação): os degradês não servem para isso.
+- **No site**, o letreiro continua em HTML (componente `lockup`) ao lado do `nexa-simbolo.svg`.
 - **Ícones e prévia de link** (`public/`): `favicon.ico` (16, 32 e 48px, com o "N" aproximado para ler bem pequeno),
   `apple-touch-icon.png`, `icon-192/512.png`, `icon-maskable-512.png`, sobre a noite `#0B0F17`, e
   `preview-pt.jpg` / `preview-en.jpg` (1200×630). A prévia segue a arte de divulgação (globo, notebook e os seis cartões de
   serviço), por pedido do Jean; é a única peça com esse visual. Ao trocar a logo, refazer todos.
-- **No site:** logo só nas faixas escuras (nav, hero, rodapé); respiro mínimo = altura do "X"; nunca sobre o ciano.
 - **Ponte com o conceito:** a órbita do símbolo é o mesmo gesto do fio do site (uma curva que liga pontas).
 
 ### Voz e texto
@@ -227,7 +225,7 @@ Todos estão no `preview.html`, com o CSS gerado em `tokens.css` (classes `.ds-*
 - **`chat`:** painel papel com balões; os do cliente em tinta à direita, os da Nexa em branco com o nome do sócio em mono.
 - **`partner`:** cartão branco com foto 3:4, cargo em mono (`CO-FUNDADOR · NEGÓCIOS`, `CO-FUNDADOR · FORWARD
   DEPLOYED ENGINEER · AI ENGINEER`), nome em display, uma frase e links de contato em azul.
-- **`lockup`:** a logo provisória (símbolo + `NEXA` + `SISTEMAS E APP`), só sobre a noite.
+- **`lockup`:** a logo em HTML (símbolo em vetor + `NEXA` + `SISTEMAS E APP`), só sobre a noite.
 - **`status`:** pílula com ponto verde pulsando.
 - **`key`:** palavra-chave em caixa invertida (papel sobre noite). No máximo uma por título.
 - **`nav`:** pílula de vidro escuro; link atual com sublinhado ciano; "WhatsApp" é o único item preenchido.
@@ -390,7 +388,7 @@ motion incompleto (agora completo), laços de rAF eternos (agora só com rolagem
   assim o Worker não precisa de binding nenhum.
 
 **Em aberto:**
-1. **Logo em vetor** com o letreiro NEXA, versão escura para o papel e favicon.
+1. Logo de uma cor só, para carimbo, bordado e gravação.
 2. Textos finais revisados por William e Jean.
 
 ---
