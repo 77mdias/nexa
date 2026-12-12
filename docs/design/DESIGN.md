@@ -285,6 +285,7 @@ Três curvas no projeto inteiro; linear só para o que acompanha a rolagem e o m
 | 15 | **wordmark-letters** | cursor | JS + rAF, só `pointer: fine` | rodapé do OhhMyDesign |
 | 16 | **status-pulse** | ambiente, 2,4s | CSS | OhhMyDesign |
 | 17 | **particle-title**: o título do hero vira ~10 mil pontos que o mouse empurra | carga + cursor | canvas 2D, mola `a = (alvo − pos)·0.02`, `v = (v + a)·0.86`, raio 96px; o `<h1>` real fica transparente por cima | título de partículas do OhhMyDesign (pedido do Jean em 2026-12-11), corrigido: texto acessível, laço para quando assenta, só com mouse, ≥ 681px e sem reduced motion |
+| 18 | **hero-logo**: o "N" se dobra em fita, a órbita fecha e o símbolo gira de leve em 3D | carga, depois ambiente (6s) | dois WebM transparentes (intro + loop, ~500 KB) sobre o SVG; receita em `logo-animado/` | próprio, pedido do Jean em 2026-12-11. Para fora da tela; com reduced motion, economia de dados ou sem vídeo transparente (Safari), fica o SVG |
 
 **Ficou de fora de propósito:** o cursor
 desenhado com `cursor: none` (atrapalha quem usa zoom e alto contraste), os bichos e o som (brincadeira demais para o

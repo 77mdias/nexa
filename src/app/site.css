@@ -512,9 +512,9 @@ html:not(.js) .thread-label {
 }
 .hero-node {
   position: absolute;
-  left: 37.5%;
-  top: 36%;
-  width: 25%;
+  left: 32%;
+  top: 32.5%;
+  width: 36%;
   animation: ds-float 6s ease-in-out infinite;
 }
 .hero-node::before {
@@ -529,6 +529,36 @@ html:not(.js) .thread-label {
 .hero-node img {
   display: block;
   width: 100%;
+  height: auto;
+}
+/* O vídeo tem folga para girar; estas medidas põem o símbolo dele exatamente sobre o SVG (2400 × 1600 unidades do
+   desenho, a partir de −220, −200, contra o viewBox 28 49 1904 1112). */
+.hero-node video {
+  position: absolute;
+  left: -13.03%;
+  top: -22.39%;
+  width: 126.05%;
+  max-width: none; /* o reset do Tailwind limita a 100% */
+  height: auto;
+  opacity: 0;
+  pointer-events: none;
+}
+.hero-node[data-logo="intro"] .hero-logo-intro,
+.hero-node[data-logo="loop"] .hero-logo-loop {
+  opacity: 1;
+}
+.hero-node[data-logo="intro"] img,
+.hero-node[data-logo="loop"] img {
+  opacity: 0;
+}
+/* Com JS, o SVG espera a intro por 1,4s e então aparece de qualquer jeito. */
+.js .hero-node:not([data-logo]) img {
+  animation: hero-logo-wait 0.3s 1.4s backwards;
+}
+@keyframes hero-logo-wait {
+  from {
+    opacity: 0;
+  }
 }
 
 /* ---------- 2. faixa ---------- */
