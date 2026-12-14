@@ -77,9 +77,88 @@ function Band({ id, light, className = "", children }: { id?: string; light?: bo
   );
 }
 
+// Cabeçalho e rodapé do site, também usados nas páginas legais (home=false: âncoras levam à home, sem troca de idioma).
+export function SiteHeader({ c, home = true }: { c: Content; home?: boolean }) {
+  const lang = c.nav.lang;
+  const wa = whatsappUrl(c.whatsappText);
+  return (
+    <header className="nav-wrap">
+      <nav className="nav" aria-label={c.nav.label}>
+        <a className="nav-logo" href={c.meta.path} aria-label="Nexa">
+          <Lockup />
+        </a>
+        <ul className="nav-links">
+          {c.nav.items.map((item) => (
+            <li key={item.href}>
+              <a href={home ? item.href : c.meta.path + item.href} data-spy={item.href.slice(1)} data-t={item.label}>
+                <span>{item.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        {home && (
+          <a className="nav-lang" href={lang.href} hrefLang={lang.hrefLang} lang={lang.hrefLang} aria-label={lang.label}>
+            <Globe />
+            {lang.short}
+          </a>
+        )}
+        <a className="nav-cta" href={wa} {...external}>
+          {c.nav.whatsapp}
+        </a>
+      </nav>
+    </header>
+  );
+}
+
+export function SiteFooter({ c, home = true }: { c: Content; home?: boolean }) {
+  const lang = c.nav.lang;
+  return (
+    <footer className="footer">
+      {home && <span className="thread-node" aria-hidden="true" />}
+      <div className="footer-top">
+        <Lockup signature={c.footer.signature} />
+        <p className="footer-claim">{c.footer.claim}</p>
+        <ul className="footer-list">
+          {c.about.people.map((p) => (
+            <li key={p.name} className="footer-person">
+              <b>{p.name}</b>
+              {p.links.map((l) => (
+                <a key={l.href} href={l.href} aria-label={`${l.net} ${l.text} (${p.name})`} {...external}>
+                  {l.net === "WhatsApp" ? <WhatsAppIcon /> : <InstagramIcon />}
+                  {l.text}
+                </a>
+              ))}
+            </li>
+          ))}
+          <li>{c.footer.city}</li>
+          <li>
+            <a href="/privacidade">{c.footer.privacy}</a>
+          </li>
+          <li>
+            <a href="/termos">{c.footer.terms}</a>
+          </li>
+          {home && (
+            <li>
+              <a href={lang.href} hrefLang={lang.hrefLang} lang={lang.hrefLang}>
+                <Globe /> {lang.label}
+              </a>
+            </li>
+          )}
+        </ul>
+      </div>
+      <p className="wordmark" aria-hidden="true">
+        <span>N</span>
+        <span>E</span>
+        <span className="x">X</span>
+        <span>A</span>
+      </p>
+      <p className="footer-legal">{c.footer.rights}</p>
+    </footer>
+  );
+}
+
 export function Site({ c }: { c: Content }) {
   const wa = whatsappUrl(c.whatsappText);
-  const lang = c.nav.lang;
 
   return (
     <div className="page">
@@ -88,29 +167,7 @@ export function Site({ c }: { c: Content }) {
         {c.nav.skip}
       </a>
 
-      <header className="nav-wrap">
-        <nav className="nav" aria-label={c.nav.label}>
-          <a className="nav-logo" href={c.meta.path} aria-label="Nexa">
-            <Lockup />
-          </a>
-          <ul className="nav-links">
-            {c.nav.items.map((item) => (
-              <li key={item.href}>
-                <a href={item.href} data-spy={item.href.slice(1)} data-t={item.label}>
-                  <span>{item.label}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <a className="nav-lang" href={lang.href} hrefLang={lang.hrefLang} lang={lang.hrefLang} aria-label={lang.label}>
-            <Globe />
-            {lang.short}
-          </a>
-          <a className="nav-cta" href={wa} {...external}>
-            {c.nav.whatsapp}
-          </a>
-        </nav>
-      </header>
+      <SiteHeader c={c} />
 
       <div className="thread" aria-hidden="true">
         <i className="thread-fill" />
@@ -337,7 +394,15 @@ export function Site({ c }: { c: Content }) {
           </div>
         </Band>
 
-        {/* 8. Perguntas */}
+        {/* 8. Agente Imobiliário (o Google pede que a home descreva o app e leve à política) */}
+        <Band id="agente" light className="agent">
+          <SectionHead label={c.agent.label} title={c.agent.title} lead={c.agent.text} />
+          <a className="ds-button" href="/privacidade">
+            {c.agent.link} <span aria-hidden="true">→</span>
+          </a>
+        </Band>
+
+        {/* 9. Perguntas */}
         <Band className="faq">
           <div className="faq-grid">
             <SectionHead label={c.faq.label} title={c.faq.title} />
@@ -355,7 +420,7 @@ export function Site({ c }: { c: Content }) {
           </div>
         </Band>
 
-        {/* 9. CTA */}
+        {/* 10. CTA */}
         <Band light className="cta">
           <h2 className="cta-title" data-reveal>
             {c.cta.title[0]} <strong>{c.cta.title[1]}</strong>
@@ -369,39 +434,7 @@ export function Site({ c }: { c: Content }) {
         </Band>
       </main>
 
-      <footer className="footer">
-        <span className="thread-node" aria-hidden="true" />
-        <div className="footer-top">
-          <Lockup signature={c.footer.signature} />
-          <p className="footer-claim">{c.footer.claim}</p>
-          <ul className="footer-list">
-            {c.about.people.map((p) => (
-              <li key={p.name} className="footer-person">
-                <b>{p.name}</b>
-                {p.links.map((l) => (
-                  <a key={l.href} href={l.href} aria-label={`${l.net} ${l.text} (${p.name})`} {...external}>
-                    {l.net === "WhatsApp" ? <WhatsAppIcon /> : <InstagramIcon />}
-                    {l.text}
-                  </a>
-                ))}
-              </li>
-            ))}
-            <li>{c.footer.city}</li>
-            <li>
-              <a href={lang.href} hrefLang={lang.hrefLang} lang={lang.hrefLang}>
-                <Globe /> {lang.label}
-              </a>
-            </li>
-          </ul>
-        </div>
-        <p className="wordmark" aria-hidden="true">
-          <span>N</span>
-          <span>E</span>
-          <span className="x">X</span>
-          <span>A</span>
-        </p>
-        <p className="footer-legal">{c.footer.rights}</p>
-      </footer>
+      <SiteFooter c={c} />
 
       <Motion />
     </div>
