@@ -212,6 +212,12 @@ export const pt = {
       },
     ],
   },
+  agent: {
+    label: "produto",
+    title: ["Agente", "Imobiliário."],
+    text: "Assistente virtual com inteligência artificial que atende pelo WhatsApp os interessados em comprar ou alugar um imóvel: a Sofia entende o que a pessoa procura, faz as perguntas de qualificação e agenda a visita com o corretor. A Nexa fornece e opera a tecnologia; o atendimento comercial é da imobiliária parceira.",
+    link: "Como tratamos os dados no atendimento",
+  },
   cta: {
     title: ["Bora ligar o", "seu negócio?"],
     lead: "Conta o problema numa mensagem. A gente responde e marca uma conversa.",
@@ -222,6 +228,8 @@ export const pt = {
     signature: "Sistemas e App",
     city: "Presidente Prudente/SP",
     rights: "© 2026 Nexa",
+    privacy: "Política de Privacidade",
+    terms: "Termos de Uso",
     deploy: "deploy",
     live: "no ar",
   },
