@@ -132,10 +132,10 @@ export function SiteFooter({ c, home = true }: { c: Content; home?: boolean }) {
           ))}
           <li>{c.footer.city}</li>
           <li>
-            <a href="/privacidade">{c.footer.privacy}</a>
+            <a href="https://atrio.wdias.tech/privacidade">{c.footer.privacy}</a>
           </li>
           <li>
-            <a href="/termos">{c.footer.terms}</a>
+            <a href="https://atrio.wdias.tech/termos">{c.footer.terms}</a>
           </li>
           {home && (
             <li>
@@ -394,10 +394,10 @@ export function Site({ c }: { c: Content }) {
           </div>
         </Band>
 
-        {/* 8. Agente Imobiliário (o Google pede que a home descreva o app e leve à política) */}
+        {/* 8. Átrio, o atendente imobiliário (o Google pede que a home descreva o app e leve à política) */}
         <Band id="agente" light className="agent">
           <SectionHead label={c.agent.label} title={c.agent.title} lead={c.agent.text} />
-          <a className="ds-button" href="/privacidade">
+          <a className="ds-button" href="https://atrio.wdias.tech/privacidade">
             {c.agent.link} <span aria-hidden="true">→</span>
           </a>
         </Band>

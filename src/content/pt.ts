@@ -95,7 +95,7 @@ export const pt = {
   projects: {
     label: "projetos",
     title: ["Sistemas", "no ar."],
-    lead: "Dois produtos construídos do zero pela Nexa e em uso hoje. Abra e teste o sistema de verdade.",
+    lead: "Três produtos construídos do zero pela Nexa. Abra e veja cada um de verdade.",
     hint: "role para ver",
     items: [
       {
@@ -123,6 +123,19 @@ export const pt = {
         img: "/projetos/central.webp",
         imgMobile: "/projetos/central-celular.webp",
         alt: "Painel da Central do Correspondente com dados de exemplo: clientes parados, cobranças do dia e documentos faltando.",
+      },
+      {
+        slug: "atrio",
+        name: "Átrio",
+        tag: "atrio.wdias.tech",
+        kind: "Atendimento imobiliário com IA",
+        text: "A Sofia, atendente virtual, responde no WhatsApp oficial da imobiliária quem procura imóvel, a qualquer hora. Ela entende o que a pessoa quer, classifica o lead, marca a visita na agenda do corretor e passa a conversa adiante quando é hora de gente.",
+        bullets: ["Resposta 24 horas no WhatsApp", "Qualificação em conversa natural", "Visita marcada no Google Agenda", "Lead quente direto para o corretor"],
+        url: "https://atrio.wdias.tech",
+        link: "Conhecer o Átrio",
+        img: "/projetos/atrio.webp",
+        imgMobile: "/projetos/atrio-celular.webp",
+        alt: "Página do Átrio: atendente virtual com IA para imobiliárias no WhatsApp.",
       },
     ],
   },
@@ -214,7 +227,7 @@ export const pt = {
   },
   agent: {
     label: "produto",
-    title: ["Agente", "Imobiliário."],
+    title: ["Átrio,", "o atendente imobiliário."],
     text: "Assistente virtual com inteligência artificial que atende pelo WhatsApp os interessados em comprar ou alugar um imóvel: a Sofia entende o que a pessoa procura, faz as perguntas de qualificação e agenda a visita com o corretor. A Nexa fornece e opera a tecnologia; o atendimento comercial é da imobiliária parceira.",
     link: "Como tratamos os dados no atendimento",
   },
