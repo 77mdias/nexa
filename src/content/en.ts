@@ -82,7 +82,7 @@ export const en: Content = {
   projects: {
     label: "projects",
     title: ["Systems", "in production."],
-    lead: "Two products built from scratch by Nexa and in use today. Open them and try the real thing.",
+    lead: "Three products built from scratch by Nexa. Open each one and see the real thing.",
     hint: "scroll to see",
     items: [
       {
@@ -110,6 +110,19 @@ export const en: Content = {
         img: "/projetos/central.webp",
         imgMobile: "/projetos/central-celular.webp",
         alt: "Central do Correspondente dashboard with sample data: stalled clients, today's reminders and missing documents.",
+      },
+      {
+        slug: "atrio",
+        name: "Átrio",
+        tag: "atrio.wdias.tech",
+        kind: "AI assistant for real estate",
+        text: "Sofia, a virtual assistant, answers property seekers on the agency's official WhatsApp at any hour. She learns what they need, ranks the lead, books the viewing on the broker's calendar and hands the conversation over when it is time for a person.",
+        bullets: ["Replies 24 hours a day on WhatsApp", "Qualifies in natural conversation", "Viewing booked on Google Calendar", "Hot leads go straight to the broker"],
+        url: "https://atrio.wdias.tech",
+        link: "See Átrio (in Portuguese)",
+        img: "/projetos/atrio.webp",
+        imgMobile: "/projetos/atrio-celular.webp",
+        alt: "Átrio page: AI virtual assistant for real estate agencies on WhatsApp.",
       },
     ],
   },
@@ -206,7 +219,7 @@ export const en: Content = {
   },
   agent: {
     label: "product",
-    title: ["Real estate", "agent."],
+    title: ["Átrio,", "the real estate assistant."],
     text: "An AI virtual assistant that answers people looking to buy or rent property on WhatsApp: Sofia learns what they need, asks the qualifying questions and books the viewing with the broker. Nexa provides and runs the technology; the partner real estate agency handles the sale or rental.",
     link: "Privacy Policy (in Portuguese)",
   },
